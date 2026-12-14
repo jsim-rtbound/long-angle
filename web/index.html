@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Long Angle — Operator tendencies by round time, for VALORANT coaches</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="brand"><b>LONG ANGLE</b><span>Where their sniper fights, and when.</span></div>
+    <div class="controls">
+        <label>Team <select id="team"></select></label>
+        <label>Map <select id="map"></select></label>
+        <label>Side <select id="side">
+            <option value="defender">Defense</option>
+            <option value="attacker">Attack</option>
+        </select></label>
+        <label>Weapon <select id="weapon"></select></label>
+        <label>Player <select id="player"></select></label>
+        <button id="self">Self-scout: Cloud9</button>
+    </div>
+</header>
+<main>
+    <section class="mapwrap">
+        <canvas id="map-canvas"></canvas>
+        <div class="chips" id="chips"></div>
+    </section>
+    <aside>
+        <div class="card" id="evidence"></div>
+        <div class="card" id="read"></div>
+        <div class="card" id="time"></div>
+        <div class="card" id="holders"></div>
+    </aside>
+</main>
+<footer>Data: official GRID esports data (Sky's The Limit 2026 hackathon release). A fight is where the shooter stood
+    when
+    their sniper hit someone. Forward = deeper toward the enemy than the median sniper with that weapon on this map and
+    side.
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Sky's The Limit 2026 hackathon data: licensed, must not be committed
+stl-hackathon-2026-grid-starter/
+*.zst
+*.jsonl
+.cache/
+# IDE workspace (project settings in .idea are kept)
+.idea/workspace.xml
+.idea/shelf/
+__pycache__/
+node_modules/

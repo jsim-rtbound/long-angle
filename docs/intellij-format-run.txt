@@ -1,0 +1,7 @@
+Formatting pipeline/extract.py...OK
+Formatting pipeline/build.py...OK
+Formatting tests/test_build.py...OK
+Formatting tests/test_logic.mjs...Skipped, not supported.
+Formatting web/index.html...OK
+5 file(s) scanned.
+4 file(s) formatted.
